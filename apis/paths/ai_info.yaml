@@ -8,7 +8,7 @@ get:
       content:
         application/json:
           schema:
-            $ref: ../components/schemas/AIinfo.yaml
+            $ref: ../components/schemas/MastroAIInfo.yaml
     "401": { description: Unhauthorized }
 delete:
   tags: [Info]

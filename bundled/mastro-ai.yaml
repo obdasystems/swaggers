@@ -973,7 +973,7 @@ paths:
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/AIinfo'
+                $ref: '#/components/schemas/MastroAIInfo'
         '401':
           description: Unhauthorized
     delete:
@@ -1811,8 +1811,8 @@ components:
           type: array
           items:
             $ref: '#/components/schemas/SimilarClass'
-    AIinfo:
-      title: AiInfo
+    MastroAIInfo:
+      title: MastroAIInfo
       type: object
       properties:
         version:
