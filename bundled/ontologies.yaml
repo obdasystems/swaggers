@@ -1043,12 +1043,12 @@ paths:
                 $ref: '#/components/schemas/DataPropertyInfo'
         '401':
           description: Unhauthorized
-  /owlOntology/{name}/version/alphabet/dataProperties/domainAndRange:
+  /owlOntology/{name}/version/alphabet/propertiesDomainAndRange:
     get:
       tags:
         - Logical
-      summary: GET mwsx/owlOntology/{name}/version/alphabet/dataProperties/domainAndRange
-      operationId: getOwlOntologyNameVersionAlphabetDataPropertiesDomainAndRange
+      summary: Get the domains and the ranges of all Object and Data Properties
+      operationId: getOwlOntologyNameVersionAlphabetPropertiesDomainAndRange
       parameters:
         - name: name
           in: path
@@ -1068,7 +1068,19 @@ paths:
               schema:
                 type: array
                 items:
-                  $ref: '#/components/schemas/DataPropertyInfo'
+                  title: PropertyDomainAndRange
+                  type: object
+                  properties:
+                    currentEntity:
+                      $ref: '#/components/schemas/OntologyEntity'
+                    domain:
+                      type: array
+                      items:
+                        $ref: '#/components/schemas/OntologyEntity'
+                    range:
+                      type: array
+                      items:
+                        $ref: '#/components/schemas/OntologyEntity'
         '401':
           description: Unhauthorized
   /owlOntology/{name}/version/graphol:

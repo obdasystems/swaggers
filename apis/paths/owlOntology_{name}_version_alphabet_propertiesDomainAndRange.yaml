@@ -1,0 +1,36 @@
+get:
+  tags: [Logical]
+  summary: Get the domains and the ranges of all Object and Data Properties
+  operationId: getOwlOntologyNameVersionAlphabetPropertiesDomainAndRange
+  parameters:
+    - name: name
+      in: path
+      required: true
+      schema: { type: string }
+    - name: version
+      in: query
+      required: true
+      schema: { type: string }
+  responses:
+    "200":
+      description: OK
+      content:
+        application/json:
+          schema:
+            type: array
+            items:
+              title: PropertyDomainAndRange
+              type: object
+              properties:
+                currentEntity:
+                  $ref: ../components/schemas/OntologyEntity.yaml
+                domain:
+                  type: array
+                  items:
+                    $ref: ../components/schemas/OntologyEntity.yaml
+                range:
+                  type: array
+                  items:
+                    $ref: ../components/schemas/OntologyEntity.yaml
+
+    "401": { description: Unhauthorized }

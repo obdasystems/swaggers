@@ -77,10 +77,8 @@ paths:
     $ref: paths/owlOntology_{name}_version_alphabet_objectProperty_{ID}_logical.yaml
   /owlOntology/{name}/version/alphabet/dataProperty/{ID}/logical:
     $ref: paths/owlOntology_{name}_version_alphabet_dataProperty_{ID}_logical.yaml
-  /owlOntology/{name}/version/alphabet/dataProperties/domainAndRange:
-    $ref: >-
-      paths/owlOntology_{name}_version_alphabet_dataProperties_domainAndRange.yaml
-
+  /owlOntology/{name}/version/alphabet/propertiesDomainAndRange:
+    $ref: paths/owlOntology_{name}_version_alphabet_propertiesDomainAndRange.yaml
   /owlOntology/{name}/version/graphol:
     $ref: paths/owlOntology_{name}_version_graphol.yaml
   /owlOntology/{name}/version/gscape:
